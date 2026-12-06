@@ -73,7 +73,7 @@ I'm a master student at SIGS, THU. Prior to that, I received my bachelor's degre
   `Wanke Xia`, Bo Lv, Xunwen Xiang, Ruoxin Peng, Haoqi Chu, Xinlei Zhu, Zhiyu Yang, Lili Yang.
 
 <h3>Jounral Papers</h3>
-- <img src="https://img.shields.io/badge/ESWA-2026-green?style=flat-square"> *[DSFC-Net: A Dual-Encoder Spatial and Frequency Co-Awareness Network for Rural Road Extraction](https://arxiv.org/abs/2602.01278)*
+- <img src="https://img.shields.io/badge/ESWA-2026-green?style=flat-square"> *[DSFC-Net: A Dual-Encoder Spatial and Frequency Co-Awareness Network for Rural Road Extraction](https://www.sciencedirect.com/science/article/pii/S0957417426040431)*
 
   Zhengbo Zhang, Yihe Tian, `Wanke Xia`, Lin Chen, Yue Sun, Kun Ding, Ying Wang, Bing Xu, Shiming Xiang.
 - <img src="https://img.shields.io/badge/Plants-2025-green?style=flat-square"> *[A Comprehensive Review of Deep Learning Applications in Cotton Industry: From Field Monitoring to Smart Processing](https://www.mdpi.com/2223-7747/14/10/1481)*
