@@ -59,7 +59,7 @@ I'm a master student at SIGS, THU. Prior to that, I received my bachelor's degre
 - <img src="https://img.shields.io/badge/EMNLP(Workshop)-2026-blue?style=flat-square"> *[MemGround: Evaluating Memory Behavior of Large Language Models in Long-Horizon Gamified Scenarios](https://openreview.net/forum?id=nWU9cZhrgc)*
 
   Yiting Zhao▲, `Wanke Xia▲`, Yihang Ding▲, Jinbo Su, Jialiang Yang, Zhengbo Zhang, Ke Wang, Wenming Yang.
-- <img src="https://img.shields.io/badge/ICONIP-2026-blue?style=flat-square"> *[IRGNN: Efficient Invariant Radar Graph Neural Network for Radar Point Cloud Object Detection](https://arxiv.org/abs/2608.14394)*
+- <img src="https://img.shields.io/badge/ICONIP-2026-blue?style=flat-square"> *[IRGNN: Efficient Invariant Radar Graph Neural Network for Radar Point Cloud Object Detection](https://link.springer.com/chapter/10.1007/978-981-92-8233-3_31)*
 
   Xiao Guo, `Wanke Xia`, Lili Yang, Caicong Wu.
 - <img src="https://img.shields.io/badge/ICLR-2026-blue?style=flat-square"> *[HSSBench: Benchmarking Humanities and Social Sciences Ability for Multimodal Large Language Models](https://openreview.net/forum?id=iQsKotob31)*
