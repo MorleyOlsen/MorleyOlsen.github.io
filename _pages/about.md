@@ -28,6 +28,7 @@ I'm a master student at SIGS, THU. Prior to that, I received my bachelor's degre
 }
 </style>
 <div class="news-scroll" markdown="1">
+- *2026.12*: 🎉🎉 1 paper was accepted by ICLR 2027 (CCF-A Conference)!
 - *2026.11*: 🎉🎉 1 paper was accepted by Expert Systems With Applications (SCI JCR-Q1 Journal)!
 - *2026.10*: 🙌🙌 We released [UP-MOPD](https://arxiv.org/abs/2610.08398) on arXiv!
 - *2026.10*: 🙌🙌 We released [Trim-ReID](https://arxiv.org/abs/2610.04361) on arXiv!
@@ -56,6 +57,9 @@ I'm a master student at SIGS, THU. Prior to that, I received my bachelor's degre
 </a>
 
 <h3>Conference Papers</h3>
+- <img src="https://img.shields.io/badge/ICLR-2027-blue?style=flat-square"> *[UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation](https://openreview.net/forum?id=LZxfSX1Oqu)*
+
+  Taojie Zhu, Jing Jin, Yuan Xia, Chenyang Ding, Qunshan He, `Wanke Xia`, Tao Sun, Yan Chen, Jian Wang, Jinjie Gu, Tao Feng.
 - <img src="https://img.shields.io/badge/EMNLP(Workshop)-2026-blue?style=flat-square"> *[MemGround: Evaluating Memory Behavior of Large Language Models in Long-Horizon Gamified Scenarios](https://openreview.net/forum?id=nWU9cZhrgc)*
 
   Yiting Zhao▲, `Wanke Xia▲`, Yihang Ding▲, Jinbo Su, Jialiang Yang, Zhengbo Zhang, Ke Wang, Wenming Yang.
@@ -82,9 +86,6 @@ I'm a master student at SIGS, THU. Prior to that, I received my bachelor's degre
 
 
 <h3>Preprints</h3>
-- <img src="https://img.shields.io/badge/arXiv-2026-red?style=flat-square"> *[UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.08398)*
-
-  Taojie Zhu, Jing Jin, Yuan Xia, Chenyang Ding, Qunshan He, `Wanke Xia`, Tao Sun, Yan Chen, Jian Wang, Jinjie Gu, Tao Feng.
 - <img src="https://img.shields.io/badge/arXiv-2026-red?style=flat-square"> *[TRIM-ReID: Duplication-Aware Token Reduction and Modality-Aligned Interaction for Multi-Modal Object Re-Identification](https://arxiv.org/abs/2610.04361)*
 
   `Wanke Xia▲`, Ruiding Zhu▲, Xingguo Xu, Zhengbo Zhang, Dongxia Liu, Yuan Jin, Taojie Zhu, Yiting Zhao, Yihang Ding.
